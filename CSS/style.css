@@ -1,0 +1,318 @@
+:root {
+    --primary-purple: #8421fe;
+    --primary-purple-dark: #6d28d9;
+    --indigo-color: #9514fb;
+    --pink-color: #ec4899;
+    --light-gray: #f6f7f9;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #1e293b;
+    padding-top: 74px;
+}
+
+.text-primary-purple {
+    color: var(--primary-purple) !important;
+}
+
+.bg-primary-purple {
+    background-color: var(--primary-purple) !important;
+}
+
+.bg-light-gray {
+    background-color: var(--light-gray);
+}
+
+.btn-purple {
+    background: linear-gradient(135deg, var(--primary-purple), var(--indigo-color));
+    color: #ffffff;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-purple:hover {
+    background: linear-gradient(135deg, var(--primary-purple-dark), var(--indigo-color));
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(124, 58, 237, 0.25);
+}
+
+.btn-soft-purple {
+    background-color: rgba(124, 58, 237, 0.1);
+    color: var(--primary-purple);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-soft-purple:hover {
+    background-color: var(--primary-purple);
+    color: #ffffff;
+}
+
+.navbar .nav-link {
+    color: #334155;
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--primary-purple);
+}
+
+.mega-dropdown {
+    position: static;
+}
+
+.mega-menu {
+    width: 92%;
+    max-width: 1140px;
+    transform: translateX(15%);
+}
+
+.mega-item {
+    transition: background-color 0.2s ease;
+}
+
+.mega-item:hover {
+    background-color: #f1f5f9;
+}
+
+.mega-thumb {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+}
+
+.mega-subtext {
+    font-size: 0.78rem;
+}
+
+.mega-link {
+    font-size: 0.9rem;
+    transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.mega-link:hover {
+    color: var(--primary-purple) !important;
+    padding-left: 4px;
+}
+
+.location-card {
+    height: 62px;
+}
+
+.location-overlay {
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.75) 0%, rgba(15, 23, 42, 0.3) 100%);
+    transition: background 0.3s ease;
+}
+
+.location-card:hover .location-overlay {
+    background: linear-gradient(90deg, rgba(124, 58, 237, 0.85) 0%, rgba(79, 70, 229, 0.45) 100%);
+}
+
+.resource-box {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resource-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.Search-section {
+    min-height: calc(100vh - 74px);
+    background: linear-gradient(rgba(76, 29, 149, 0.82), rgba(49, 46, 129, 0.88)), url("../Images/hero-bg-img.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.search-box {
+    max-width: 960px;
+}
+
+.hero-stats {
+    max-width: 820px;
+}
+
+.section-badge {
+    background-color: rgba(124, 58, 237, 0.1);
+    color: var(--primary-purple);
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.section-title {
+    background: linear-gradient(135deg, var(--primary-purple), var(--pink-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.section-subtitle {
+    max-width: 600px;
+}
+
+ .property-card {
+    box-shadow: 0 20px 35px rgba(15, 23, 42, 0.1) !important;
+}
+
+
+
+.property-img-wrapper {
+    height: 240px;
+}
+
+.property-img-wrapper img {
+    transition: transform 0.4s ease;
+}
+
+.property-card .property-img-wrapper img {
+    transform: scale(1.06);
+}
+
+.form-label .focus-ring{
+    color: var(--primary-purple-dark);
+}
+
+.fav-btn {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fav-btn:hover {
+    color: #ef4444;
+}
+
+.agent-avatar {
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+}
+
+.service-tabs .nav-link {
+    color: #64748b;
+    border-radius: 0.75rem;
+    transition: all 0.25s ease;
+}
+
+.service-tabs .nav-link.active {
+    background-color: var(--primary-purple);
+    color: #ffffff;
+}
+
+.service-icon-box {
+    width: 44px;
+    height: 44px;
+    background-color: rgba(124, 58, 237, 0.1);
+}
+
+.service-feature-img {
+    height: 380px;
+}
+
+.testimonials-section {
+    background: linear-gradient(135deg, #5b21b6 0%, #3730a3 100%);
+}
+
+.testimonial-card {
+    max-width: 820px;
+}
+
+.testimonial-avatar {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+}
+
+.carousel-nav-btn {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.faq-accordion {
+    max-width: 850px;
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+    background-color: rgba(124, 58, 237, 0.06);
+    color: var(--primary-purple);
+    box-shadow: none;
+}
+
+.faq-accordion .accordion-button:focus {
+    box-shadow: none;
+}
+
+.contact-top-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-top-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+.contact-icon-badge {
+    width: 48px;
+    height: 48px;
+    font-size: 1.2rem;
+}
+
+.bg-purple-soft {
+    background-color: rgba(124, 58, 237, 0.1);
+}
+
+.bg-indigo-soft {
+    background-color: rgba(79, 70, 229, 0.1);
+}
+
+.text-indigo {
+    color: var(--indigo-color);
+}
+
+.bg-pink-soft {
+    background-color: rgba(236, 72, 153, 0.1);
+}
+
+.text-pink {
+    color: var(--pink-color);
+}
+
+.bg-blue-soft {
+    background-color: rgba(59, 130, 246, 0.1);
+}
+
+.info-circle {
+    width: 42px;
+    height: 42px;
+}
+
+.social-banner {
+    background: linear-gradient(135deg, var(--primary-purple), var(--indigo-color));
+}
+
+.social-btn {
+    width: 36px;
+    height: 36px;
+    color: #682e99;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.social-btn:hover {
+    background-color: #a14afc;
+    transform: scale(1.25);
+}
+
+.footer-section {
+    background: linear-gradient(135deg, #4f1797 0%, #58168c 100%);
+}
